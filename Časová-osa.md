@@ -1,11 +1,3 @@
-# 1.2.2022
-
-* migrace z wild-karoline.github.io
-* přesun příspěvků ze složky _posts do _drafts
-* první seznámení s github actions
-* přesun informací z readme do wiki
-* základní úpravy _config
-
 # 2.2.2022
 
 * příprava stávajícíh článků na téma blogování
@@ -17,5 +9,13 @@
 * srovnání social media ikon s emailem vedle, úprava zápatí
 * sitemap plugin (pro google search console)
 * na google search console zažádáno o indexaci hlavní stránky a stránky o mně
+
+# 1.2.2022
+
+* migrace z wild-karoline.github.io
+* přesun příspěvků ze složky _posts do _drafts
+* první seznámení s github actions
+* přesun informací z readme do wiki
+* základní úpravy _config
 
 
