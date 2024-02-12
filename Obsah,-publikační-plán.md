@@ -2,9 +2,9 @@
 
 | Datum | Příspěvek | Odkaz web | Odkaz Jekyll markdown |
 | --- | --- | --- | --- |
-| 05.02.2024 | Jak založit blog | - | - |
-| 08.02.2024 | Základní konfigurace blogu | - | - |
-| 12.02.2024 | Jak vytvořit příspěvek na blog | - | - |
+| 05.02.2024 | Jak založit blog | https://kaelwi.github.io/blogovani/jak-zalozit-blog | - |
+| 08.02.2024 | Základní konfigurace blogu | https://kaelwi.github.io/blogovani/zakladni-konfigurace-blogu | - |
+| 12.02.2024 | Jak vytvořit příspěvek na blog | https://kaelwi.github.io/blogovani/jak-vytvorit-prispevek-na-blog | - |
 | 15.02.2024 | Jak zveřejnit blog | - | - |
 | 19.02.2024 |Příspěvek se nezobrazuje? | - | - |
 | 22.02.204 | Jak jsem vytvořila rozcestník | - | - |
