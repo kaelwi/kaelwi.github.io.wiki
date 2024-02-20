@@ -5,8 +5,8 @@
 | 05.02.2024 | Jak založit blog | https://kaelwi.github.io/blogovani/jak-zalozit-blog | 
 | 08.02.2024 | Základní konfigurace blogu | https://kaelwi.github.io/blogovani/zakladni-konfigurace-blogu | 
 | 12.02.2024 | Jak vytvořit příspěvek na blog | https://kaelwi.github.io/blogovani/jak-vytvorit-prispevek-na-blog | 
-| 15.02.2024 | Jak zveřejnit blog | - | 
-| 19.02.2024 |Příspěvek se nezobrazuje? | - | 
+| 15.02.2024 | Jak zveřejnit blog | https://kaelwi.github.io/blogovani/jak-zverejnit-blog | 
+| 19.02.2024 |Příspěvek se nezobrazuje? | https://kaelwi.github.io/blogovani/prispevek-se-nezobrazuje | 
 | 22.02.204 | Jak jsem vytvořila rozcestník | - | 
 | 26.02.2024 | Title = title \| description??? | - | 
 | 29.02.2024 | Google Analytics | - | 
@@ -16,21 +16,23 @@
 
 | Datum | Příspěvek | Odkaz web |
 | --- | --- | --- |
-| _TBA_ | Úvod do programování v jazyce C | - | 
-| _TBA_ | První program, datové typy a printf | - |
-| _TBA_ | Operátory v C | - |
-| _TBA_ | Opakování - datové typy, operátory, ASCII | - |
-| _TBA_ | Smyčky a podmínky v C |- | 
-| _TBA_ | scanf, aneb formátované načítání textu | - | 
-| _TBA_ | Funkce v C | - | 
-| _TBA_ | Opakování - kalkulačka | - | 
-| _TBA_ | Další příklady | - | 
-| _TBA_ | Datová pole (arrays) | - | 
-| _TBA_ | Textové řetězce (strings) | - | 
-| _TBA_ | Argumenty z příkazového řádku | - | 
-| _TBA_ | Strings - příklady | - | 
-| _TBA_ | Preprocesor | - | 
-| _TBA_ | Pointer (ukazatel) | - | 
+| 07.03.2024 | Úvod do programování v jazyce C | - | 
+| 14.03.2024 | První program, datové typy a printf | - |
+| 21.03.2024 | Operátory v C | - |
+| 28.03.2024 | Opakování - datové typy, operátory, ASCII | - |
+| 04.04.2024 | Smyčky a podmínky v C |- | 
+| 11.04.2024 | scanf, aneb formátované načítání textu | - | 
+| 18.04.2024 | Funkce v C | - | 
+| 25.04.2024 | Opakování - kalkulačka | - | 
+| 02.05.2024 | Další příklady | - | 
+| 09.05.2024 | Datová pole (arrays) | - | 
+| 16.05.2024 | Textové řetězce (strings) | - | 
+| 23.05.2024 | Argumenty z příkazového řádku | - | 
+| 30.05.2024 | Strings - příklady | - | 
+| 06.06.2024 | Preprocesor | - | 
+| 13.06.2024 | Pointer (ukazatel) | - | 
+| 20.06.2024 | Příklad - Bubble Sort | - | 
+| 13.06.2024 | Dynamická alokace paměti | - | 
 
 # Nezařazené
 
