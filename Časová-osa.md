@@ -1,3 +1,11 @@
+# 20.2.2022
+
+* pravidelná žádost o indexaci stránek
+* pravidelné přidávání příspěvků na IG
+* příprava příspěvků na IG dopředu
+* různé designy příspěvků pro různé kategorie
+* příprava stávajících článků na téma programování v jazyce C
+
 # 2.2.2022
 
 * příprava stávajícíh článků na téma blogování
