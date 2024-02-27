@@ -7,8 +7,8 @@
 | 12.02.2024 | Jak vytvořit příspěvek na blog | https://kaelwi.github.io/blogovani/jak-vytvorit-prispevek-na-blog | 
 | 15.02.2024 | Jak zveřejnit blog | https://kaelwi.github.io/blogovani/jak-zverejnit-blog | 
 | 19.02.2024 |Příspěvek se nezobrazuje? | https://kaelwi.github.io/blogovani/prispevek-se-nezobrazuje | 
-| 22.02.204 | Jak vytvořit obsah podle kategorií | [-](https://kaelwi.github.io/blogovani/jak-vytvorit-obsah-podle-kategorii) | 
-| 26.02.2024 | Title = title \| description??? | [-](https://kaelwi.github.io/blogovani/title-tag-title-description) | 
+| 22.02.204 | Jak vytvořit obsah podle kategorií | https://kaelwi.github.io/blogovani/jak-vytvorit-obsah-podle-kategorii | 
+| 26.02.2024 | Title = title \| description??? | https://kaelwi.github.io/blogovani/title-tag-title-description | 
 | 29.02.2024 | Google Analytics | - | 
 | 04.03.2024 | Indexování Googlem | - | 
 
