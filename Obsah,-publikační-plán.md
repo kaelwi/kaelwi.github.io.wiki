@@ -1,6 +1,6 @@
 # Blogování
 
-| Datum | Příspěvek | Odkaz web | 
+| Datum | Příspěvek | Odkaz na web | 
 | --- | --- | --- |
 | 05.02.2024 | Jak založit blog | https://kaelwi.github.io/blogovani/jak-zalozit-blog | 
 | 08.02.2024 | Základní konfigurace blogu | https://kaelwi.github.io/blogovani/zakladni-konfigurace-blogu | 
