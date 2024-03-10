@@ -9,14 +9,14 @@
 | 19.02.2024 |Příspěvek se nezobrazuje? | https://kaelwi.github.io/blogovani/prispevek-se-nezobrazuje | 
 | 22.02.204 | Jak vytvořit obsah podle kategorií | https://kaelwi.github.io/blogovani/jak-vytvorit-obsah-podle-kategorii | 
 | 26.02.2024 | Title = title \| description??? | https://kaelwi.github.io/blogovani/title-tag-title-description | 
-| 29.02.2024 | Google Analytics | - | 
-| 04.03.2024 | Indexování Googlem | - | 
+| 29.02.2024 | Google Analytics | https://kaelwi.github.io/blogovani/google-analytics | 
+| 04.03.2024 | Indexování Googlem | https://kaelwi.github.io/blogovani/indexovani-googlem | 
 
 # Programovací jazyk C
 
 | Datum | Příspěvek | Odkaz web |
 | --- | --- | --- |
-| 07.03.2024 | Úvod do programování v jazyce C | - | 
+| 07.03.2024 | Úvod do programování v jazyce C | https://kaelwi.github.io/programovaci-jazyk-c/uvod-do-programovani-v-jazyce-c | 
 | 14.03.2024 | První program, datové typy a printf | - |
 | 21.03.2024 | Operátory v C | - |
 | 28.03.2024 | Opakování - datové typy, operátory, ASCII | - |
@@ -32,7 +32,8 @@
 | 06.06.2024 | Preprocesor | - | 
 | 13.06.2024 | Pointer (ukazatel) | - | 
 | 20.06.2024 | Příklad - Bubble Sort | - | 
-| 13.06.2024 | Dynamická alokace paměti | - | 
+| 27.06.2024 | Dynamická alokace paměti | - | 
+| 04.07.2024 | Enum a Struct | - |
 
 # Nezařazené
 
